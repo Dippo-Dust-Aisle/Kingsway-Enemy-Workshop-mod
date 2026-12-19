@@ -4,7 +4,7 @@
 # Kingsway Enemy Workshop
 
 Make your own enemies for **Kingsway** and fight them in the real game. The editor runs in your browser, but only on your own PC. You don't need an internet connection.
-**Note: This is 1.0, so there expect some bugs bugs. If there are issues with cropping on images, try checking the box for "*Sky Monster Portrait (97 x 99)*" to on.
+**Note: This is 1.0, so there expect some bugs. If there are issues with cropping on images, try checking the box for "*Sky Monster Portrait (97 x 99)*" to on.
 
 ## Features
 
@@ -19,20 +19,20 @@ Make your own enemies for **Kingsway** and fight them in the real game. The edit
 
 ## Requirements
 
-- Windows and the Steam version of ***Kingsway* 1.2.1**, unmodded.
-- A web browser. The Workshop opens in it.
+- Windows and an unmodded Steam version of ***Kingsway* 1.2.1**.
+- Any web browser. *Needed for the Workshop to open in via Localhost.*
 - The installer gets these for you if they're missing:
   - [.NET 10 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64)
   - [UndertaleModTool 0.9.2.0](https://github.com/UnderminersTeam/UndertaleModTool/releases) (`UndertaleModTool_v0.9.2.0-Windows.zip`)
 
 ## Install
 
-1. Download `Kingsway-Enemy-Workshop-V2.zip` and extract it anywhere, for example your Downloads folder.
-2. Double-click **Install.cmd** and answer its questions. It will:
-   - find your *Kingsway* folder through Steam, or ask you to pick it;
+1. Download `Kingsway-Enemy-Workshop-V2.zip` and extract it anywhere; folder doesn't matter.
+2. Double-click **Install.cmd** and answer the questions that appear. It will:
+   - automatically find *Kingsway* folder through Steam, or ask you to pick it;
    - check that the game is unmodded (it opens Steam's file check if it isn't);
    - install .NET 10 if needed (Windows asks for permission);
-   - download UndertaleModTool 0.9.2.0 from its official GitHub release and check the file;
+   - download UndertaleModTool 0.9.2.0 from its official GitHub release and check the files;
    - copy the Workshop to `Kingsway\KingswayModdingV2`, back up the original `data.win`, and read the game's enemies, items and graphics;
    - optionally import the sample enemies, install them into the game, and add a desktop shortcut.
 3. Afterwards, start the Workshop with **Start Workshop.cmd** in `Kingsway\KingswayModdingV2`, or with the desktop shortcut.
